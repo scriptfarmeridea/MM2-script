@@ -248,7 +248,7 @@ local Runtime = {
 	IsDeadInLobby = false,
 	CoinsCollectedSession = 0,
 	CurrentBagCount = 0,
-	MaxBagCapacity = 40,
+	MaxBagCapacity = 50,
 	BagIsFull = false,
 	HasResetThisRound = false,
 	HasReturnedToMapThisRound = false,
@@ -591,7 +591,7 @@ local function IsTargetPlayerDoneOrBagFull(targetName)
 			return true
 		end
 		local dataCoins = pData.Coins or pData.CoinBag or pData.Bag or pData.CurrentCoins
-		local dataMax = pData.MaxCoins or pData.MaxBag or Runtime.MaxBagCapacity or 40
+		local dataMax = pData.MaxCoins or pData.MaxBag or Runtime.MaxBagCapacity or 50
 		if type(dataCoins) == "number" and type(dataMax) == "number" and dataMax > 0 and dataCoins >= dataMax then
 			return true
 		end
@@ -606,8 +606,8 @@ local function IsTargetPlayerDoneOrBagFull(targetName)
 		return true
 	end
 
-	if CheckReplicatedBagFull(targetPlr, Runtime.MaxBagCapacity or 40)
-		or CheckReplicatedBagFull(GetCharacter(targetPlr), Runtime.MaxBagCapacity or 40)
+	if CheckReplicatedBagFull(targetPlr, Runtime.MaxBagCapacity or 50)
+		or CheckReplicatedBagFull(GetCharacter(targetPlr), Runtime.MaxBagCapacity or 50)
 	then
 		return true
 	end
